@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		27DD806A2F709BEF006C8CF1 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 27DD80692F709BEF006C8CF1 /* WidgetKit.framework */; };
+		27DD806C2F709BEF006C8CF1 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 27DD806B2F709BEF006C8CF1 /* SwiftUI.framework */; };
+		27DD807D2F709BF1006C8CF1 /* FitnessLogWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 27DD80672F709BEF006C8CF1 /* FitnessLogWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		270B502D2F2E65A10027BF23 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +27,61 @@
 			remoteGlobalIDString = 270B50192F2E659D0027BF23;
 			remoteInfo = FitnessLog;
 		};
+		27DD807B2F709BF1006C8CF1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 270B50122F2E659C0027BF23 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 27DD80662F709BEF006C8CF1;
+			remoteInfo = FitnessLogWidgetsExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		27DD80822F709BF1006C8CF1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				27DD807D2F709BF1006C8CF1 /* FitnessLogWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		270B501A2F2E659D0027BF23 /* FitnessLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitnessLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		270B502C2F2E65A10027BF23 /* FitnessLogTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitnessLogTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		270B50362F2E65A10027BF23 /* FitnessLogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitnessLogUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		27DD80672F709BEF006C8CF1 /* FitnessLogWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FitnessLogWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		27DD80692F709BEF006C8CF1 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		27DD806B2F709BEF006C8CF1 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		270B51002F2E65A10027BF23 /* Exceptions for "FitnessLog" folder in "FitnessLog" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 270B50192F2E659D0027BF23 /* FitnessLog */;
+		};
+		27DD807E2F709BF1006C8CF1 /* Exceptions for "FitnessLogWidgets" folder in "FitnessLogWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 27DD80662F709BEF006C8CF1 /* FitnessLogWidgetsExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		270B501C2F2E659D0027BF23 /* FitnessLog */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				270B51002F2E65A10027BF23 /* Exceptions for "FitnessLog" folder in "FitnessLog" target */,
+			);
 			path = FitnessLog;
 			sourceTree = "<group>";
 		};
@@ -43,6 +93,14 @@
 		270B50392F2E65A10027BF23 /* FitnessLogUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = FitnessLogUITests;
+			sourceTree = "<group>";
+		};
+		27DD806D2F709BEF006C8CF1 /* FitnessLogWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				27DD807E2F709BF1006C8CF1 /* Exceptions for "FitnessLogWidgets" folder in "FitnessLogWidgetsExtension" target */,
+			);
+			path = FitnessLogWidgets;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +127,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		27DD80642F709BEF006C8CF1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27DD806C2F709BEF006C8CF1 /* SwiftUI.framework in Frameworks */,
+				27DD806A2F709BEF006C8CF1 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +145,8 @@
 				270B501C2F2E659D0027BF23 /* FitnessLog */,
 				270B502F2F2E65A10027BF23 /* FitnessLogTests */,
 				270B50392F2E65A10027BF23 /* FitnessLogUITests */,
+				27DD806D2F709BEF006C8CF1 /* FitnessLogWidgets */,
+				27DD80682F709BEF006C8CF1 /* Frameworks */,
 				270B501B2F2E659D0027BF23 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +157,18 @@
 				270B501A2F2E659D0027BF23 /* FitnessLog.app */,
 				270B502C2F2E65A10027BF23 /* FitnessLogTests.xctest */,
 				270B50362F2E65A10027BF23 /* FitnessLogUITests.xctest */,
+				27DD80672F709BEF006C8CF1 /* FitnessLogWidgetsExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		27DD80682F709BEF006C8CF1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				27DD80692F709BEF006C8CF1 /* WidgetKit.framework */,
+				27DD806B2F709BEF006C8CF1 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +181,12 @@
 				270B50162F2E659D0027BF23 /* Sources */,
 				270B50172F2E659D0027BF23 /* Frameworks */,
 				270B50182F2E659D0027BF23 /* Resources */,
+				27DD80822F709BF1006C8CF1 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				27DD807C2F709BF1006C8CF1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				270B501C2F2E659D0027BF23 /* FitnessLog */,
@@ -163,6 +244,28 @@
 			productReference = 270B50362F2E65A10027BF23 /* FitnessLogUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		27DD80662F709BEF006C8CF1 /* FitnessLogWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 27DD807F2F709BF1006C8CF1 /* Build configuration list for PBXNativeTarget "FitnessLogWidgetsExtension" */;
+			buildPhases = (
+				27DD80632F709BEF006C8CF1 /* Sources */,
+				27DD80642F709BEF006C8CF1 /* Frameworks */,
+				27DD80652F709BEF006C8CF1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				27DD806D2F709BEF006C8CF1 /* FitnessLogWidgets */,
+			);
+			name = FitnessLogWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = FitnessLogWidgetsExtension;
+			productReference = 27DD80672F709BEF006C8CF1 /* FitnessLogWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -170,8 +273,8 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1620;
-				LastUpgradeCheck = 1620;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					270B50192F2E659D0027BF23 = {
 						CreatedOnToolsVersion = 16.2;
@@ -183,6 +286,9 @@
 					270B50352F2E65A10027BF23 = {
 						CreatedOnToolsVersion = 16.2;
 						TestTargetID = 270B50192F2E659D0027BF23;
+					};
+					27DD80662F709BEF006C8CF1 = {
+						CreatedOnToolsVersion = 26.3;
 					};
 				};
 			};
@@ -203,6 +309,7 @@
 				270B50192F2E659D0027BF23 /* FitnessLog */,
 				270B502B2F2E65A10027BF23 /* FitnessLogTests */,
 				270B50352F2E65A10027BF23 /* FitnessLogUITests */,
+				27DD80662F709BEF006C8CF1 /* FitnessLogWidgetsExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +330,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		270B50342F2E65A10027BF23 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		27DD80652F709BEF006C8CF1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +367,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		27DD80632F709BEF006C8CF1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +386,11 @@
 			isa = PBXTargetDependency;
 			target = 270B50192F2E659D0027BF23 /* FitnessLog */;
 			targetProxy = 270B50372F2E65A10027BF23 /* PBXContainerItemProxy */;
+		};
+		27DD807C2F709BF1006C8CF1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 27DD80662F709BEF006C8CF1 /* FitnessLogWidgetsExtension */;
+			targetProxy = 27DD807B2F709BF1006C8CF1 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -327,6 +453,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -383,6 +510,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -396,13 +524,10 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FitnessLog/Preview Content\"";
+				DEVELOPMENT_TEAM = G384ML6WH3;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessLog/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -424,13 +549,10 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FitnessLog/Preview Content\"";
+				DEVELOPMENT_TEAM = G384ML6WH3;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessLog/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -512,6 +634,68 @@
 			};
 			name = Release;
 		};
+		27DD80802F709BF1006C8CF1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G384ML6WH3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitnessLogWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FitnessLogWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Fitnes.FitnessLog.FitnessLogWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		27DD80812F709BF1006C8CF1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G384ML6WH3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitnessLogWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FitnessLogWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Fitnes.FitnessLog.FitnessLogWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -547,6 +731,15 @@
 			buildConfigurations = (
 				270B50472F2E65A10027BF23 /* Debug */,
 				270B50482F2E65A10027BF23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		27DD807F2F709BF1006C8CF1 /* Build configuration list for PBXNativeTarget "FitnessLogWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27DD80802F709BF1006C8CF1 /* Debug */,
+				27DD80812F709BF1006C8CF1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
